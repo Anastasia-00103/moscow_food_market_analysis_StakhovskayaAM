@@ -1,8 +1,28 @@
+# Virtual environment
 .venv/
+venv/
+env/
+
+# Python
 __pycache__/
-.ipynb_checkpoints/
 *.pyc
-.env
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
 .vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log
