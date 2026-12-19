@@ -7,6 +7,8 @@
 **Период исследования:** лето 2022 года  
 **Заказчик:** инвестиционный фонд Shut Up and Take My Money
 
+[Скачать презентацию в PDF](presentation/Central_Perk_StakhovskayaAM.pdf)
+
 ---
 
 ## Описание проекта
